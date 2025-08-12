@@ -1,0 +1,14 @@
+[2025-07-06 01:44:49,848] INFO: Failed to load SSL library: <class 'OSError'> (no library called "ssl" found)
+[2025-07-06 01:44:49,849] INFO: cryptg module not installed and libssl not found, falling back to (slower) Python encryption
+[2025-07-06 01:48:29,567] INFO: Failed to load SSL library: <class 'OSError'> (no library called "ssl" found)
+[2025-07-06 01:48:29,568] INFO: cryptg module not installed and libssl not found, falling back to (slower) Python encryption
+[2025-07-06 01:48:29,860] INFO: Listening Telegram channels: ['ArcaneGems', 'spidersjournal', 'shockedjstrading', 'defiantportal', 'kiritomoonshots', 'CTtradec', 'CookersCooks', 'PowsGemCalls', 'maythousdegens', 'KOLscope']
+[2025-07-06 01:48:29,860] INFO: Connecting to 149.154.167.51:443/TcpFull...
+[2025-07-06 01:48:31,078] INFO: Connection to 149.154.167.51:443/TcpFull complete!
+[2025-07-06 01:50:34,960] INFO: Telegram parser started. Waiting for messages...
+[2025-07-06 02:08:06,546] INFO: Failed to load SSL library: <class 'OSError'> (no library called "ssl" found)
+[2025-07-06 02:08:06,546] INFO: cryptg module not installed and libssl not found, falling back to (slower) Python encryption
+[2025-07-06 02:08:06,777] INFO: Listening Telegram channels: ['ArcaneGems', 'spidersjournal', 'shockedjstrading', 'defiantportal', 'kiritomoonshots', 'CTtradec', 'CookersCooks', 'PowsGemCalls', 'maythousdegens', 'KOLscope']
+[2025-07-06 02:08:06,777] INFO: Connecting to 149.154.167.51:443/TcpFull...
+[2025-07-06 02:08:06,826] INFO: Connection to 149.154.167.51:443/TcpFull complete!
+[2025-07-06 02:08:07,162] INFO: Telegram parser started. Waiting for messages...

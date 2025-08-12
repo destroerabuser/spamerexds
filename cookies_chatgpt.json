@@ -1,0 +1,137 @@
+[
+  {
+    "domain": "chatgpt.com",
+    "httpOnly": false,
+    "name": "oai-gn",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": ""
+  },
+  {
+    "domain": ".chatgpt.com",
+    "expiry": 1782860559,
+    "httpOnly": false,
+    "name": "oai-sc",
+    "path": "/",
+    "sameSite": "None",
+    "secure": true,
+    "value": "0gAAAAABoYxePiW2cmcuVYaq-patrA2JQclUWT1v83ZmkGXxtkHFCDLBh7E3U7hFWQfPTc8_vcIqS8QiHUGX2qJVYsLuwnM508rlmAvCHYanBDCunTGDqUOef_iPuq7Zw_cDSlKNrWylse4eH6VOUriKYkynyk1X-j-Zq2LOx3GFwGB0aVtUsZ-zSPYmJA5PKAKqSTzztTEyrSvpINqjeY1_rbRnaw8P5baiHr_XtkYV22kvXqn7PR18"
+  },
+  {
+    "domain": "chatgpt.com",
+    "expiry": 1753916559,
+    "httpOnly": false,
+    "name": "oai-model-sticky-for-new-chats",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "false"
+  },
+  {
+    "domain": ".chatgpt.com",
+    "expiry": 1782428467,
+    "httpOnly": false,
+    "name": "oai-did",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "54949460-ca80-4ff8-bd96-1f7b99936ed1"
+  },
+  {
+    "domain": ".chatgpt.com",
+    "expiry": 1751326267,
+    "httpOnly": true,
+    "name": "__cf_bm",
+    "path": "/",
+    "sameSite": "None",
+    "secure": true,
+    "value": "pT7jziqWBzj.JGIhI9zZn_EmHBjoNqP4MJELbYge7lA-1751324467-1.0.1.1-VYOQGx4ZXu9jdIkZf9o.FqkWLjRgt03ciHFopi7V59FKwvkQQg.NxDm5D0Kh.ejoszAlqS1jKxHqglcVrl4bX5p42vl0dVXcmyzFfDyZyfU"
+  },
+  {
+    "domain": "chatgpt.com",
+    "expiry": 1751328067,
+    "httpOnly": true,
+    "name": "__cflb",
+    "path": "/",
+    "sameSite": "None",
+    "secure": true,
+    "value": "0H28vzvP5FJafnkHxigzNzx1VHUBBoXPrUUYTMdQkSF"
+  },
+  {
+    "domain": ".chatgpt.com",
+    "expiry": 1759100558,
+    "httpOnly": true,
+    "name": "__Secure-next-auth.session-token",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..WuRpqEAWT4712Xs0.WMl1Q_LY60DYbs4GmJNGRrdQrEOCw6H34ihJSY0OE3zdx1fg2VbYsoVmOj5HEvoIcy_jXDg31DLLaWlN9jwh5mARkhB6aMmiZk_rlkKPuA7mObU8pqp5AbC-s_Us1XO0_AYO7xtO_f1L8f00IH8jMPfmMiuYBYycoKYBcr6u2ND2fneFtPa6QNYzhVgxdmivtSBfIX564mb-vF4HgJPbLdyfQWV4XpymYQZxRXJmOJ6VcWyUsdEPXq1Xn2bCud5FzTHjgSgo1QAGFzImTYSTLpK_twlD24uAt6vWjIkuiQsvt0nDJ7iZnT6ro8_ZbaakV7TvcTJ1sxGSe9N32zHs2MIEsusCCbwdvgj7OhNQvSv7TguPcqR8kaadjNOUnShot2MPs0eyXMMHmBKBEVSkJZY33hppFr6sHhq7QwTdxmGqX8qGgThs9kRqJlIZWSS6YoC-v5du_kDJW40NlcpgrAuL1odkn5Q9OvFoZzHUJ4w-Y-71fO-r9YgMPUnsqVhrHJ47-gTfWmjpYK-y3O5_PJiebQgq_3NUxn9SLxSChDUwdSnJoI0XjZliFyAO8nclMP4l6N6B7K_Z0FNRS_FgauW7wV5Ambw4FmYoWRvKQIshzhMlTTp7hyuCaseDtkjerVAkvnHMhYw8zXeZhyd_GN07fNcSJsjq1oCSJCWhkoxg8dDolJ3i3KazeJCz2Mw9Zw4EftGlIA01o_Uau4E8u0ogm7CaCeyatfdQltUUPRdVQZr5ygOJjuZM83bDrzQlz42AMIf0DJmDdiTT5fKemjoOuNqMFHAnR_ZQaoW7uHBaP9qGEIw5kWbXcB1s0qGfnuB_yYsQ3LzGNcMaNfQaVJYTfxpanef7qbnjW0EAemGTtx5NUJskJU0VQyDtoDixnaKWBE_zMa-2UHGqSmJfU819wao99i2D1xMdRMpfsSDUIrS8Pi7Bca9_Fpm_kqSUk-4H_sVhg-SLAEakGXwF9cNSNmwLdctqNRa-Q05OPx5s3Zs4mfd9mybk4VpRPqU9P6unwZUDpT966QltZ2Qo2lyZG25bykHvUgnthFOGpQ53avpOaPVG48kbo1mF9qa-aA9sWfQtbyIbHE-Fy5ejkNE-3fFoaP-CkJZvVX280z9S58xkSLgtGt1xgokTyKdzjyHOUc9tcuMSSGDmYGxZl6yqtI2C3fmIbDra5Fb1dyAXqDL5ON3uq3DHb1fP9fQj_IxlJ68XgYVwM2t0hekn3Ou4KjXMmwZfNeS1Jz5LMKgk4jCuezMHTT4CicoYckvgBtvXBvl-kanbLz01EgJd20pmNKfP9cKrShbYOlTdueiDBhg1cA3aAxry_PrGq_aamU6orpXdcDORFwNMEnx-GD1WEKQWZJqC4rQG_B8tUydNJsy095Gb5bm0Bt7RwEPD56LH5EelaxhERA_DZSthBt8clarjAPI0-NKlOZvA56VEX7OYqWxuBOfLE3UcU71SQaKS4x2UN40MjGZGj_mGKk3YCUl3PyGsCANqdfai84g6o_WlO8tqMP5sSku_bMWPtgzjBc5eb9_8E773zRUYZWI1EXZ77hJQ4RRU4MaJqny3TLqhArCWyHulmUGvUU3AoiWOUWQcgj6cWR_FjX7ItaqjGfDAREBvYfNX2dQrhuQnpVEcoBUdaHZCmd0w4xr69wG5X8hmoMR7-vEh3oiK7876e3ns0K1CQV8cPx_csffjPLMjCcqbgjsRoAmzu11Qd_y98V1kwv8H6fvCXgODU9TPXfn1KByGB7vlTjwMjWn6jbve_DOJBJnDoQT_f8Y6U0hfCLiCeKcu95Qp6dl8T3_JWXCETnOlSgFytbNOolWJIZFZlpPU8OjqL23U7Uv8dOWjoxSmSHrPCK-_WUVSpe691pUJpmctg-PlhhC-AGV24R286hmHbcNG9KYo0XRkCKnDizMhYied2PiPY64splI7GQMlOC7J0jM6VPG0HjnLSM3EPVdN51RIiMdTO2vUsLYyooIzClFMrGCysk-rgqanuJpanLPEvV2oIuPFArz-z6kxcSPcdTYljrl9OMs9LiXeAhGQCB53UIGl0buYGmcQ1VlwGkli20WuVfFfLOmvs-VfVOaecrdUJUWFXPwEwto16r_N-aFYhp0IIoIQh82PTtkjs7qH_l9gJ6zTYOLPOPshR1xo4n8YS07DPFipQ58klLhCxPzs3xfhOSkiI947Z4M_4LU4d13Fbdp1dJEyopkkz9aFuZ4X8GS0IOyGdhqbR4NAVAPss-MwzbTFA2JvCxVmoVr1hh785VfAD7PXq3P1uj3Yk9tQ5zQyHrFvOBXDVzw4xQ4pK0lgujtTkeL3SkQ7lBlS_D64waG-ewIeh-u1Z4AlrF-kNTlDS07wWz8EnRwb1Uirv5est7FpVAeHjUX0_UzfMaPcqTwANCTfzpoT9MsULNjF2Li67tB7ZgZHNe6YDFsGSgW1LCw5m_tCxzu9nFVVxdzdZgu71BTzc_xASlvrjFC2tlA2rNon7ySLShHngz2EB7g29Z0kqzOMLy9sYAxpGFHYuuYr73TNyhb_Xwm9gKgnnSoKWWunf-vC6wty0nKPpf-0kIid8gpwmibLBBYPkM0OT31ZZUXE7fHT2PWJh5rZ2yr4Xqa7816TFbHaixXU6Ik_sxyN_i8DRcgeiRCf9Vh1H9Q2xKSbnLnV55t9_J51hI7N2ykzCI_UAHCCm-EwgpzTNNIIHwgpxNXP_ks32t9WZK8-QW0Km1U5Jf32fpD8l8RfrpUlcy2CmRcIYR-_Uk7xdUfKC-Z5-L8jKsLx54BEO13XVJ4OeN8gXIZXrExOaGdf4OHCJ1BaRPtl5HzknftbMeQ3qq79qhJVY1AZmDI-xfMua4-w4Qddgg1w20iVWpyjTkVptvUoZPS3-cuhCj6TReclwEA1cxJx23fbTBBs0KnKkHvtLMHxcTwQOnym1-tAFXPalHJJGk0diXdJ6pL49NhpfWRmN77YUY6t76mgEZeZrRbnxkV-n5K9tvG1Yq5WdvB8jrBCew-hG20zbmdyTWyHv84zhg0Td3xQZXAZ7yFtqOrN9PhculeCAjmcpx9xmxt-cvI3YQzlUo6WlBCnAAlCbahzbIUGloMDhdx3SDESdDt02jGDLJUaq_tb6-Ep9iFwgtIwSlqJffOMJG7AuG_A4jIofE3V-Miui-SBdlqlBLAIu04nqU4T5jU4q42du1Jx2j4m4L-Z4vrZbH5d3a9BwW46nUe5BUwy3x1wuwKN5Qm8sLm0z4Y4gHVMdNWzHZvZD6iRdqyioPSqatHtyn8IyCHR56s09-tQsNc8-_jqA2oWAQWAocKu3A7RboWkD7j-8kspAHpOZoQdac9uTvXhRQqVx4NVjUC1pwpfcBtKFxhyk1dHvzO77E1tMBgMhuieCkd5_7N1cFKYjzMKQL2EHPy6HpeDHOCW0PnkjMT5GszU0E3Hb8y6WBDvkqu5bF2Fl_vbHzOPRfEfInP5BPsVF6ysX3dd0RF3Ohp7wCdz9qx1vswIdwmQmDe7bZM3SRg9pfX4bVt1gqsDo8JmRoZhPBsP4vPGufp-wwk6p06I0Xny5INoh7F8qOv_jFvoxfe4EgmR6jz53V8Y4g9g.zLj0q0IMHlAV8atBYGrS1g"
+  },
+  {
+    "domain": "chatgpt.com",
+    "expiry": 1782428558,
+    "httpOnly": false,
+    "name": "oai-hlib",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "true"
+  },
+  {
+    "domain": "chatgpt.com",
+    "httpOnly": true,
+    "name": "__Secure-next-auth.callback-url",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "https%3A%2F%2Fchatgpt.com%2F"
+  },
+  {
+    "domain": ".chatgpt.com",
+    "expiry": 1782860467,
+    "httpOnly": true,
+    "name": "cf_clearance",
+    "path": "/",
+    "sameSite": "None",
+    "secure": true,
+    "value": "ksiWWHxWDDtE7IOWCjwrIHESw_Nvzc6Y7h5OS6g6SYM-1751324467-1.2.1.1-ichGXTV2MD14pbD10YaWmZgOpjUxTD2nB2C5w7o_NHo24yW68qdsCP8y.JGAXFx5jDXQI3dZpnqBtOue7wQVOxvhVktpdQTsC3ji7HBAapQOhwib9kPXcSHD3vysUrwbUPL45uPk8ch8pyLWgskay6tNN0ndJkjxxW70lEiVyW9QVdSJnBQKBQPRAw4Sr8CH1LJnVkAwl80H0jiMl13nqG5oYfoSwQVr97xtfcbilUVqtcDMZx9DqKg4BTM5ahEKwdZ.XYr6QU5YNxW2xIyYanDMaLScsXwBSxaH_vZU9zV2ItwP300RzH_wMm5pweojOPE9sTbPNnJ47S5Gf3V5wRJrkhtWsC3Z5EehdCewR_I"
+  },
+  {
+    "domain": "chatgpt.com",
+    "expiry": 1751325463,
+    "httpOnly": false,
+    "name": "_dd_s",
+    "path": "/",
+    "sameSite": "Strict",
+    "secure": false,
+    "value": "rum=0&expire=1751325460092&logs=1&id=e8af0c21-4a71-460e-8949-70c5a0e7ddb8&created=1751324468040"
+  },
+  {
+    "domain": "chatgpt.com",
+    "httpOnly": false,
+    "name": "oai-hm",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "SHOULD_WE_BEGIN%20%7C%20GOOD_TO_SEE_YOU"
+  },
+  {
+    "domain": ".chatgpt.com",
+    "httpOnly": true,
+    "name": "_cfuvid",
+    "path": "/",
+    "sameSite": "None",
+    "secure": true,
+    "value": "AZO9NGdYxhTFnMZmzDuNWozXGEL7cAKwmAkY3CsnEN0-1751324467532-0.0.1.1-604800000"
+  },
+  {
+    "domain": "chatgpt.com",
+    "httpOnly": true,
+    "name": "__Host-next-auth.csrf-token",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "de782b4ceb36b1513e720a00c863b23c93fd23f16401a4a78c11ba3b179ec8f5%7C5f0863d6b260b430eadcc686374e8ff9906789953385903b3839d5c045fd4c14"
+  }
+]

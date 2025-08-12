@@ -1,0 +1,700 @@
+[2025-07-01 21:43:00,781] INFO: sdvkbayznv_rambler_ru self_userid=None
+[2025-07-01 21:50:31,855] INFO: sdvkbayznv_rambler_ru self_userid=None
+[2025-07-01 22:00:09,866] DEBUG: GPT browser launched and cookies loaded.
+[2025-07-01 22:00:11,155] DEBUG: ✅ Successfully opened GPT chat: Вопросы о мемкойнах и ординалах
+[2025-07-01 22:00:15,116] DEBUG: ✅ Successfully opened GPT chat: Вопросы о мемкойнах и ординалах
+[2025-07-01 22:00:58,739] DEBUG: ✅ Successfully opened GPT chat: Вопросы о мемкойнах и ординалах
+[2025-07-01 22:01:03,339] INFO: Replied: DtatNgcDFjsoK5K23ghVfPXsufQLms72iMKbBwoc ... -> volume's wild, not sure if I ape or sit  ...
+[2025-07-01 22:01:05,739] DEBUG: ✅ Successfully opened GPT chat: Вопросы о мемкойнах и ординалах
+[2025-07-01 22:04:30,328] ERROR: Outer loop error: Page.query_selector_all: Target page, context or browser has been closed
+[2025-07-01 22:04:30,330] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 521, in run_discord_responder
+    await tglogger.bot.send_message(user_id, "👀 Responder started reading chat. Waiting for new messages!")
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\async_api\_generated.py", line 8102, in query_selector_all
+    await self._impl_obj.query_selector_all(selector=selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_page.py", line 416, in query_selector_all
+    return await self._main_frame.query_selector_all(selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_frame.py", line 311, in query_selector_all
+    await self._channel.send("querySelectorAll", dict(selector=selector)),
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 61, in send
+    return await self._connection.wrap_api_call(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 528, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: Page.query_selector_all: Target page, context or browser has been closed
+
+[2025-07-01 22:05:16,229] INFO: sdvkbayznv_rambler_ru self_userid=925114484572430407
+[2025-07-01 22:48:30,343] DEBUG: GPT browser launched and cookies loaded.
+[2025-07-01 22:48:31,584] DEBUG: ✅ Successfully opened GPT chat: Вопросы о мемкойнах и ординалах
+[2025-07-01 22:48:35,542] DEBUG: ✅ Successfully opened GPT chat: Вопросы о мемкойнах и ординалах
+[2025-07-01 22:49:20,022] DEBUG: ✅ Successfully opened GPT chat: Вопросы о мемкойнах и ординалах
+[2025-07-01 22:49:24,871] INFO: Replied: Can't join yet. Asking to download app f ... -> lol, someone’s about to get rugged fr ...
+[2025-07-01 22:49:27,727] DEBUG: ✅ Successfully opened GPT chat: Вопросы о мемкойнах и ординалах
+[2025-07-02 22:33:16,252] INFO: sdvkbayznv_rambler_ru self_userid=925114484572430407
+[2025-07-02 22:41:11,147] DEBUG: GPT browser launched and cookies loaded.
+[2025-07-02 22:41:12,360] DEBUG: ✅ Successfully opened GPT chat: Вопросы о мемкойнах и ординалах
+[2025-07-02 22:41:17,711] DEBUG: ✅ Successfully opened GPT chat: Вопросы о мемкойнах и ординалах
+[2025-07-02 22:41:24,716] DEBUG: ✅ Successfully opened GPT chat: Вопросы о мемкойнах и ординалах
+[2025-07-02 22:43:18,897] INFO: Replied: Yay you made it, 
+MetaMinerX
+!
+ — 
+10:31 ... -> DEX chart looking spicy, could send but  ...
+[2025-07-02 22:43:21,580] DEBUG: ✅ Successfully opened GPT chat: Вопросы о мемкойнах и ординалах
+[2025-07-02 22:55:34,740] INFO: sdvkbayznv_rambler_ru self_userid=925114484572430407
+[2025-07-02 22:58:45,801] DEBUG: GPT browser launched and cookies loaded.
+[2025-07-02 22:58:46,992] DEBUG: ✅ Successfully opened GPT chat: Вопросы о мемкойнах и ординалах
+[2025-07-02 22:58:51,403] DEBUG: ✅ Successfully opened GPT chat: Вопросы о мемкойнах и ординалах
+[2025-07-02 22:58:55,608] DEBUG: ✅ Successfully opened GPT chat: Вопросы о мемкойнах и ординалах
+[2025-07-02 22:59:02,893] INFO: Replied: DEX chart looking spicy, could send but  ... -> No idea. ...
+[2025-07-02 22:59:05,332] DEBUG: ✅ Successfully opened GPT chat: Вопросы о мемкойнах и ординалах
+[2025-07-02 23:06:26,112] DEBUG: ✅ Successfully opened GPT chat: Вопросы о мемкойнах и ординалах
+[2025-07-02 23:06:29,306] DEBUG: ✅ Successfully opened GPT chat: Вопросы о мемкойнах и ординалах
+[2025-07-02 23:07:12,804] DEBUG: ✅ Successfully opened GPT chat: Вопросы о мемкойнах и ординалах
+[2025-07-02 23:07:58,918] INFO: Replied: might be cooked already... feels like to ... -> No idea.. ...
+[2025-07-02 23:08:45,493] DEBUG: ✅ Successfully opened GPT chat: Вопросы о мемкойнах и ординалах
+[2025-07-03 05:12:18,089] INFO: sdvkbayznv_rambler_ru self_userid=925114484572430407
+[2025-07-03 05:14:53,961] INFO: sdvkbayznv_rambler_ru self_userid=925114484572430407
+[2025-07-03 05:16:53,082] ERROR: Outer loop error: Page.query_selector_all: Target page, context or browser has been closed
+[2025-07-03 05:16:53,083] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 519, in run_discord_responder
+    messages = await page.query_selector_all(MESSAGE_SELECTOR)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\async_api\_generated.py", line 8102, in query_selector_all
+    await self._impl_obj.query_selector_all(selector=selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_page.py", line 416, in query_selector_all
+    return await self._main_frame.query_selector_all(selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_frame.py", line 311, in query_selector_all
+    await self._channel.send("querySelectorAll", dict(selector=selector)),
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 61, in send
+    return await self._connection.wrap_api_call(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 528, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: Page.query_selector_all: Target page, context or browser has been closed
+
+[2025-07-03 05:17:45,849] INFO: sdvkbayznv_rambler_ru self_userid=925114484572430407
+[2025-07-03 05:50:22,994] INFO: sdvkbayznv_rambler_ru self_userid=925114484572430407
+[2025-07-03 05:53:23,872] ERROR: Outer loop error: Page.query_selector_all: Target page, context or browser has been closed
+[2025-07-03 05:53:23,934] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 409, in run_discord_responder
+    messages = await page.query_selector_all(MESSAGE_SELECTOR)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\async_api\_generated.py", line 8102, in query_selector_all
+    await self._impl_obj.query_selector_all(selector=selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_page.py", line 416, in query_selector_all
+    return await self._main_frame.query_selector_all(selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_frame.py", line 311, in query_selector_all
+    await self._channel.send("querySelectorAll", dict(selector=selector)),
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 61, in send
+    return await self._connection.wrap_api_call(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 528, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: Page.query_selector_all: Target page, context or browser has been closed
+
+[2025-07-03 05:53:27,027] ERROR: Outer loop error: Page.query_selector_all: Target page, context or browser has been closed
+[2025-07-03 05:53:27,028] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 409, in run_discord_responder
+    messages = await page.query_selector_all(MESSAGE_SELECTOR)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\async_api\_generated.py", line 8102, in query_selector_all
+    await self._impl_obj.query_selector_all(selector=selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_page.py", line 416, in query_selector_all
+    return await self._main_frame.query_selector_all(selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_frame.py", line 311, in query_selector_all
+    await self._channel.send("querySelectorAll", dict(selector=selector)),
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 61, in send
+    return await self._connection.wrap_api_call(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 528, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: Page.query_selector_all: Target page, context or browser has been closed
+
+[2025-07-03 05:54:23,873] INFO: sdvkbayznv_rambler_ru self_userid=925114484572430407
+[2025-07-03 06:02:15,853] INFO: Replied: 5iXWoBEgXZLsVixhDKynSdBDFTu9znAiPE93wyiP ... -> Too early to tell. ...
+[2025-07-03 06:39:27,656] INFO: sdvkbayznv_rambler_ru self_userid=925114484572430407
+[2025-07-03 06:40:21,653] ERROR: Outer loop error: Page.query_selector_all: Target page, context or browser has been closed
+[2025-07-03 06:40:21,653] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 409, in run_discord_responder
+    messages = await page.query_selector_all(MESSAGE_SELECTOR)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\async_api\_generated.py", line 8102, in query_selector_all
+    await self._impl_obj.query_selector_all(selector=selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_page.py", line 416, in query_selector_all
+    return await self._main_frame.query_selector_all(selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_frame.py", line 311, in query_selector_all
+    await self._channel.send("querySelectorAll", dict(selector=selector)),
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 61, in send
+    return await self._connection.wrap_api_call(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 528, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: Page.query_selector_all: Target page, context or browser has been closed
+
+[2025-07-03 06:41:12,114] INFO: sdvkbayznv_rambler_ru self_userid=925114484572430407
+[2025-07-03 07:06:06,429] INFO: sdvkbayznv_rambler_ru self_userid=925114484572430407
+[2025-07-03 08:37:26,293] INFO: sdvkbayznv_rambler_ru self_userid=925114484572430407
+[2025-07-03 08:37:26,589] ERROR: Global/fatal error in responder: 'Playwright' object has no attribute 'event'
+[2025-07-03 08:37:26,590] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 264, in run_discord_responder
+    @discord_py_client.event
+AttributeError: 'Playwright' object has no attribute 'event'
+
+[2025-07-03 08:45:31,583] INFO: sdvkbayznv_rambler_ru self_userid=925114484572430407
+[2025-07-03 08:49:53,811] ERROR: Outer loop error: Page.query_selector_all: Target page, context or browser has been closed
+[2025-07-03 08:49:53,811] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 341, in run_discord_responder
+    messages = await page.query_selector_all(MESSAGE_SELECTOR)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\async_api\_generated.py", line 8102, in query_selector_all
+    await self._impl_obj.query_selector_all(selector=selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_page.py", line 416, in query_selector_all
+    return await self._main_frame.query_selector_all(selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_frame.py", line 311, in query_selector_all
+    await self._channel.send("querySelectorAll", dict(selector=selector)),
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 61, in send
+    return await self._connection.wrap_api_call(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 528, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: Page.query_selector_all: Target page, context or browser has been closed
+
+[2025-07-03 08:49:56,888] ERROR: Outer loop error: Page.query_selector_all: Target page, context or browser has been closed
+[2025-07-03 08:49:56,889] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 341, in run_discord_responder
+    messages = await page.query_selector_all(MESSAGE_SELECTOR)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\async_api\_generated.py", line 8102, in query_selector_all
+    await self._impl_obj.query_selector_all(selector=selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_page.py", line 416, in query_selector_all
+    return await self._main_frame.query_selector_all(selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_frame.py", line 311, in query_selector_all
+    await self._channel.send("querySelectorAll", dict(selector=selector)),
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 61, in send
+    return await self._connection.wrap_api_call(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 528, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: Page.query_selector_all: Target page, context or browser has been closed
+
+[2025-07-03 09:01:35,342] INFO: sdvkbayznv_rambler_ru self_userid=925114484572430407
+[2025-07-03 09:59:55,569] ERROR: Global/fatal error in responder: Page.goto: Target page, context or browser has been closed
+Call log:
+  - navigating to "https://discord.com/login", waiting until "load"
+
+[2025-07-03 09:59:55,571] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 300, in run_discord_responder
+    await page.goto("https://discord.com/login")
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\async_api\_generated.py", line 8987, in goto
+    await self._impl_obj.goto(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_page.py", line 552, in goto
+    return await self._main_frame.goto(**locals_to_params(locals()))
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_frame.py", line 145, in goto
+    await self._channel.send("goto", locals_to_params(locals()))
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 61, in send
+    return await self._connection.wrap_api_call(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 528, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: Page.goto: Target page, context or browser has been closed
+Call log:
+  - navigating to "https://discord.com/login", waiting until "load"
+
+
+[2025-07-03 10:51:35,927] ERROR: Global/fatal error in responder: Page.goto: net::ERR_ABORTED at https://discord.com/channels/1388850936738218045/1388850936738218048
+Call log:
+  - navigating to "https://discord.com/channels/1388850936738218045/1388850936738218048", waiting until "load"
+
+[2025-07-03 10:51:35,928] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 305, in run_discord_responder
+    await page.goto(f"https://discord.com/channels/{server}/{channel}")
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\async_api\_generated.py", line 8987, in goto
+    await self._impl_obj.goto(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_page.py", line 552, in goto
+    return await self._main_frame.goto(**locals_to_params(locals()))
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_frame.py", line 145, in goto
+    await self._channel.send("goto", locals_to_params(locals()))
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 61, in send
+    return await self._connection.wrap_api_call(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 528, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Page.goto: net::ERR_ABORTED at https://discord.com/channels/1388850936738218045/1388850936738218048
+Call log:
+  - navigating to "https://discord.com/channels/1388850936738218045/1388850936738218048", waiting until "load"
+
+
+[2025-07-03 10:54:22,824] INFO: sdvkbayznv_rambler_ru self_userid=925114484572430407
+[2025-07-03 11:04:32,069] INFO: Replied: FREE MINT of @BellaHL_
+
+We are giving aw ... -> When and how do I claim the free mint? ...
+[2025-07-03 11:08:56,312] INFO: sdvkbayznv_rambler_ru self_userid=925114484572430407
+[2025-07-03 11:10:44,708] INFO: Replied: Price: $0.12 Volume 24h: $23,000 Market  ... -> Volume's solid, could go higher! ...
+[2025-07-03 11:45:03,425] INFO: sdvkbayznv_rambler_ru self_userid=925114484572430407
+[2025-07-03 12:00:04,232] INFO: sdvkbayznv_rambler_ru self_userid=925114484572430407
+[2025-07-03 14:28:33,418] INFO: sdvkbayznv_rambler_ru self_userid=925114484572430407
+[2025-07-03 16:08:01,517] INFO: sdvkbayznv_rambler_ru self_userid=925114484572430407
+[2025-07-03 17:24:15,722] INFO: Replied: Andrew Tate (@Cobratate)
+GM ... -> Lowkey same 😴 morning vibes ...
+[2025-07-03 17:40:51,194] INFO: Replied: Yuval Rooz  (@YuvalRooz) Not only is @cz ... -> finally back online! missed this convo 🤔 ...
+[2025-07-03 18:58:19,331] INFO: Replied:  $flipcoin  Aped some here, well the nar ... -> Dude, $flipco💀in's got some hype behind  ...
+[2025-07-03 19:05:09,825] INFO: Replied: Might be too late to get in on this part ... -> Volume looks good for $flipcoin but I'm  ...
+[2025-07-03 19:11:16,233] INFO: Replied: So this is what I was hoping $chef and $ ... -> Idk man,. seems like $flipcoin's getting ...
+[2025-07-03 19:28:04,961] INFO: Replied: Volume looks good for $flipcoin but I'm  ... -> RUG VIBES ARE STRONG WITH ME TOO FAM,. V ...
+[2025-07-03 19:37:05,652] INFO: Replied: Lol $CHEF's got my attention now,! That  ... -> Yeah same here,! Chef's got some juice b ...
+[2025-07-03 19:49:58,390] INFO: Replied: RUG VIBES ARE STRONG WITH ME TOO FAM,. V ... -> Bruh I'm still waiting for $flipcoin to  ...
+[2025-07-03 20:27:33,197] INFO: Replied: First Stream starting in 30 minutes (7PM ... -> Finally back online! 😴 missed this convo ...
+[2025-07-04 09:20:11,036] INFO: Replied: Gambling   https://dexscreener.com/solan ... -> Bruh looks like we might have a new play ...
+[2025-07-04 14:03:04,950] INFO: Replied: Bro I'm seeing same vibes as before low  ... -> Bro yeah same vibes with this new token  ...
+[2025-07-04 19:47:57,396] ERROR: Outer loop error: Page.query_selector_all: Target page, context or browser has been closed
+[2025-07-04 19:47:57,397] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 743, in run_discord_responder
+    messages = await page.query_selector_all(MESSAGE_SELECTOR)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\async_api\_generated.py", line 8102, in query_selector_all
+    await self._impl_obj.query_selector_all(selector=selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_page.py", line 416, in query_selector_all
+    return await self._main_frame.query_selector_all(selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_frame.py", line 311, in query_selector_all
+    await self._channel.send("querySelectorAll", dict(selector=selector)),
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 61, in send
+    return await self._connection.wrap_api_call(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 528, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: Page.query_selector_all: Target page, context or browser has been closed
+
+[2025-07-04 19:48:00,657] ERROR: Outer loop error: Page.query_selector_all: Target page, context or browser has been closed
+[2025-07-04 19:48:00,657] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 743, in run_discord_responder
+    messages = await page.query_selector_all(MESSAGE_SELECTOR)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\async_api\_generated.py", line 8102, in query_selector_all
+    await self._impl_obj.query_selector_all(selector=selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_page.py", line 416, in query_selector_all
+    return await self._main_frame.query_selector_all(selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_frame.py", line 311, in query_selector_all
+    await self._channel.send("querySelectorAll", dict(selector=selector)),
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 61, in send
+    return await self._connection.wrap_api_call(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 528, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: Page.query_selector_all: Target page, context or browser has been closed
+
+[2025-07-04 22:58:07,215] INFO: Replied: Yup still think Capelartz's drop looks g ... -> Yeah same vibes bro,. That rug vibe's st ...
+[2025-07-04 23:16:06,917] INFO: Replied: We got token tourney today alpha points  ... -> Tourney's gonna be intense. Alpha points ...
+[2025-07-04 23:23:45,929] INFO: Replied: Yeah same vibes bro,. That rug vibe's st ... -> Yeah same here bro,! Chef's got some jui ...
+[2025-07-04 23:44:37,570] INFO: Replied: Tourney's gonna be intense. Alpha points ... -> Same here bro been thinking about it too ...
+[2025-07-04 23:52:52,954] INFO: Replied: Yeah still thinking Capelartz's drop is  ... -> Man I'm still seeing those rug vibes wit ...
+[2025-07-05 13:15:21,492] INFO: Replied: GMGM ... -> Finally back online! Missed this convo.  ...
+[2025-07-05 13:28:10,037] INFO: Replied: watching https://dexscreener.com/solana/ ... -> Still got that rug vibe with me fam volu ...
+[2025-07-05 13:38:55,995] INFO: Replied: flipcoin [611K/17.4%] - flipcoin/SOL ⬆︎ ... -> Summary of chat so far (as I remember) s ...
+[2025-07-05 13:45:10,537] INFO: Replied: Same here bro decent volume and market c ... -> Yeah same vibes bro community's gotta ke ...
+[2025-07-05 14:01:16,567] ERROR: Outer loop error: 400 API key not valid. Please pass a valid API key. [reason: "API_KEY_INVALID"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+, locale: "en-US"
+message: "API key not valid. Please pass a valid API key."
+]
+[2025-07-05 14:01:16,570] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 1034, in run_discord_responder
+    state = await run_discord_pipeline({"msg": text.strip()}, state)
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 834, in run_discord_pipeline
+    state = await llm_node(inputs, state)
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 725, in llm_node
+    summary = await summarize_history_gemini(gemini_model, system_prompt, dialog_history)
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 370, in summarize_history_gemini
+    summary = await loop.run_in_executor(None, lambda: gemini_model.generate_content(prompt).text)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\concurrent\futures\thread.py", line 52, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 370, in <lambda>
+    summary = await loop.run_in_executor(None, lambda: gemini_model.generate_content(prompt).text)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\google\generativeai\generative_models.py", line 331, in generate_content
+    response = self._client.generate_content(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\google\ai\generativelanguage_v1beta\services\generative_service\client.py", line 835, in generate_content
+    response = rpc(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\google\api_core\gapic_v1\method.py", line 131, in __call__
+    return wrapped_func(*args, **kwargs)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\google\api_core\retry\retry_unary.py", line 294, in retry_wrapped_func
+    return retry_target(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\google\api_core\retry\retry_unary.py", line 156, in retry_target
+    next_sleep = _retry_error_helper(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\google\api_core\retry\retry_base.py", line 214, in _retry_error_helper
+    raise final_exc from source_exc
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\google\api_core\retry\retry_unary.py", line 147, in retry_target
+    result = target()
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\google\api_core\timeout.py", line 130, in func_with_timeout
+    return func(*args, **kwargs)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\google\api_core\grpc_helpers.py", line 78, in error_remapped_callable
+    raise exceptions.from_grpc_error(exc) from exc
+google.api_core.exceptions.InvalidArgument: 400 API key not valid. Please pass a valid API key. [reason: "API_KEY_INVALID"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+, locale: "en-US"
+message: "API key not valid. Please pass a valid API key."
+]
+
+[2025-07-05 14:19:24,558] ERROR: Outer loop error: ElementHandle.query_selector: Target page, context or browser has been closed
+[2025-07-05 14:19:24,561] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 772, in run_discord_responder
+    time_elem = await msg.query_selector('time')
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\async_api\_generated.py", line 2873, in query_selector
+    await self._impl_obj.query_selector(selector=selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_element_handle.py", line 318, in query_selector
+    await self._channel.send("querySelector", dict(selector=selector))
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 61, in send
+    return await self._connection.wrap_api_call(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 528, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: ElementHandle.query_selector: Target page, context or browser has been closed
+
+[2025-07-05 14:19:27,653] ERROR: Outer loop error: Page.query_selector_all: Target page, context or browser has been closed
+[2025-07-05 14:19:27,653] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 760, in run_discord_responder
+    messages = await page.query_selector_all(MESSAGE_SELECTOR)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\async_api\_generated.py", line 8102, in query_selector_all
+    await self._impl_obj.query_selector_all(selector=selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_page.py", line 416, in query_selector_all
+    return await self._main_frame.query_selector_all(selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_frame.py", line 311, in query_selector_all
+    await self._channel.send("querySelectorAll", dict(selector=selector)),
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 61, in send
+    return await self._connection.wrap_api_call(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 528, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: Page.query_selector_all: Target page, context or browser has been closed
+
+[2025-07-05 14:26:39,041] ERROR: Outer loop error: name 'update_longterm_memory' is not defined
+[2025-07-05 14:26:39,048] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 825, in run_discord_responder
+    update_longterm_memory(acc_dir, author_userid, text)
+NameError: name 'update_longterm_memory' is not defined
+
+[2025-07-05 14:26:43,347] ERROR: Outer loop error: name 'update_longterm_memory' is not defined
+[2025-07-05 14:26:43,356] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 825, in run_discord_responder
+    update_longterm_memory(acc_dir, author_userid, text)
+NameError: name 'update_longterm_memory' is not defined
+
+[2025-07-05 14:26:47,820] ERROR: Outer loop error: name 'update_longterm_memory' is not defined
+[2025-07-05 14:26:47,827] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 825, in run_discord_responder
+    update_longterm_memory(acc_dir, author_userid, text)
+NameError: name 'update_longterm_memory' is not defined
+
+[2025-07-05 14:26:52,282] ERROR: Outer loop error: name 'update_longterm_memory' is not defined
+[2025-07-05 14:26:52,288] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 825, in run_discord_responder
+    update_longterm_memory(acc_dir, author_userid, text)
+NameError: name 'update_longterm_memory' is not defined
+
+[2025-07-05 14:26:56,536] ERROR: Outer loop error: name 'update_longterm_memory' is not defined
+[2025-07-05 14:26:56,544] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 825, in run_discord_responder
+    update_longterm_memory(acc_dir, author_userid, text)
+NameError: name 'update_longterm_memory' is not defined
+
+[2025-07-05 14:27:01,025] ERROR: Outer loop error: name 'update_longterm_memory' is not defined
+[2025-07-05 14:27:01,033] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 825, in run_discord_responder
+    update_longterm_memory(acc_dir, author_userid, text)
+NameError: name 'update_longterm_memory' is not defined
+
+[2025-07-05 14:27:05,472] ERROR: Outer loop error: name 'update_longterm_memory' is not defined
+[2025-07-05 14:27:05,480] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 825, in run_discord_responder
+    update_longterm_memory(acc_dir, author_userid, text)
+NameError: name 'update_longterm_memory' is not defined
+
+[2025-07-05 14:27:09,780] ERROR: Outer loop error: name 'update_longterm_memory' is not defined
+[2025-07-05 14:27:09,789] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 825, in run_discord_responder
+    update_longterm_memory(acc_dir, author_userid, text)
+NameError: name 'update_longterm_memory' is not defined
+
+[2025-07-05 14:27:14,267] ERROR: Outer loop error: name 'update_longterm_memory' is not defined
+[2025-07-05 14:27:14,276] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 825, in run_discord_responder
+    update_longterm_memory(acc_dir, author_userid, text)
+NameError: name 'update_longterm_memory' is not defined
+
+[2025-07-05 14:27:17,359] ERROR: Outer loop error: Page.query_selector_all: Target page, context or browser has been closed
+[2025-07-05 14:27:17,360] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 756, in run_discord_responder
+    messages = await page.query_selector_all(MESSAGE_SELECTOR)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\async_api\_generated.py", line 8102, in query_selector_all
+    await self._impl_obj.query_selector_all(selector=selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_page.py", line 416, in query_selector_all
+    return await self._main_frame.query_selector_all(selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_frame.py", line 311, in query_selector_all
+    await self._channel.send("querySelectorAll", dict(selector=selector)),
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 61, in send
+    return await self._connection.wrap_api_call(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 528, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: Page.query_selector_all: Target page, context or browser has been closed
+
+[2025-07-05 14:27:20,481] ERROR: Outer loop error: Page.query_selector_all: Target page, context or browser has been closed
+[2025-07-05 14:27:20,482] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 756, in run_discord_responder
+    messages = await page.query_selector_all(MESSAGE_SELECTOR)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\async_api\_generated.py", line 8102, in query_selector_all
+    await self._impl_obj.query_selector_all(selector=selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_page.py", line 416, in query_selector_all
+    return await self._main_frame.query_selector_all(selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_frame.py", line 311, in query_selector_all
+    await self._channel.send("querySelectorAll", dict(selector=selector)),
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 61, in send
+    return await self._connection.wrap_api_call(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 528, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: Page.query_selector_all: Target page, context or browser has been closed
+
+[2025-07-05 15:29:56,302] INFO: Replied: $SBET went full 45x in just a few days.  ... -> 45x?!  Nasdaq listed and casino/betting  ...
+[2025-07-05 15:32:59,637] INFO: Replied: $flipcoin got that spicy vol and wild ar ... -> Sol degen szn back?  LFG! Spicy vol on $ ...
+[2025-07-05 15:45:04,650] INFO: Replied: Sol degen szn back?  LFG! Spicy vol on $ ... -> Flipcoin liq still sus?  Think I'll wait ...
+[2025-07-05 15:55:16,743] INFO: Replied: Flipcoin still lookin' sus need more con ... -> Capelartz vol does look tasty might be w ...
+[2025-07-05 23:55:16,139] ERROR: Outer loop error: Page.query_selector_all: Target page, context or browser has been closed
+[2025-07-05 23:55:16,139] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 820, in run_discord_responder
+    messages = await page.query_selector_all(MESSAGE_SELECTOR)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\async_api\_generated.py", line 8102, in query_selector_all
+    await self._impl_obj.query_selector_all(selector=selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_page.py", line 416, in query_selector_all
+    return await self._main_frame.query_selector_all(selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_frame.py", line 311, in query_selector_all
+    await self._channel.send("querySelectorAll", dict(selector=selector)),
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 61, in send
+    return await self._connection.wrap_api_call(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 528, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: Page.query_selector_all: Target page, context or browser has been closed
+
+[2025-07-06 00:05:10,460] ERROR: Outer loop error: Page.query_selector_all: Target page, context or browser has been closed
+[2025-07-06 00:05:10,461] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 820, in run_discord_responder
+    messages = await page.query_selector_all(MESSAGE_SELECTOR)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\async_api\_generated.py", line 8102, in query_selector_all
+    await self._impl_obj.query_selector_all(selector=selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_page.py", line 416, in query_selector_all
+    return await self._main_frame.query_selector_all(selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_frame.py", line 311, in query_selector_all
+    await self._channel.send("querySelectorAll", dict(selector=selector)),
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 61, in send
+    return await self._connection.wrap_api_call(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 528, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: Page.query_selector_all: Target page, context or browser has been closed
+
+[2025-07-06 00:14:12,696] ERROR: Outer loop error: Page.query_selector_all: Target page, context or browser has been closed
+[2025-07-06 00:14:12,697] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 823, in run_discord_responder
+    messages = await page.query_selector_all(MESSAGE_SELECTOR)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\async_api\_generated.py", line 8102, in query_selector_all
+    await self._impl_obj.query_selector_all(selector=selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_page.py", line 416, in query_selector_all
+    return await self._main_frame.query_selector_all(selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_frame.py", line 311, in query_selector_all
+    await self._channel.send("querySelectorAll", dict(selector=selector)),
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 61, in send
+    return await self._connection.wrap_api_call(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 528, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: Page.query_selector_all: Target page, context or browser has been closed
+
+[2025-07-06 00:33:49,332] INFO: Replied: Got back from the fucken gym and got rug ... -> Damn rugged by Elon,.  Brutal.  AP pump  ...
+[2025-07-06 00:40:06,960] INFO: Replied: just bought the OG AMERICA PARTY launche ... -> OG AMERICA PARTY? Sounds like a rug pull ...
+[2025-07-06 00:46:10,336] INFO: Replied: enter at your own risk! wait for burn/re ... -> fren burns/renounces dont mean shit thes ...
+[2025-07-06 01:37:04,110] ERROR: Outer loop error: Page.query_selector_all: Target page, context or browser has been closed
+[2025-07-06 01:37:04,110] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 775, in run_discord_responder
+    messages = await page.query_selector_all(MESSAGE_SELECTOR)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\async_api\_generated.py", line 8102, in query_selector_all
+    await self._impl_obj.query_selector_all(selector=selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_page.py", line 416, in query_selector_all
+    return await self._main_frame.query_selector_all(selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_frame.py", line 311, in query_selector_all
+    await self._channel.send("querySelectorAll", dict(selector=selector)),
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 61, in send
+    return await self._connection.wrap_api_call(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 528, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: Page.query_selector_all: Target page, context or browser has been closed
+
+[2025-07-06 01:37:07,191] ERROR: Outer loop error: Page.query_selector_all: Target page, context or browser has been closed
+[2025-07-06 01:37:07,192] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 775, in run_discord_responder
+    messages = await page.query_selector_all(MESSAGE_SELECTOR)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\async_api\_generated.py", line 8102, in query_selector_all
+    await self._impl_obj.query_selector_all(selector=selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_page.py", line 416, in query_selector_all
+    return await self._main_frame.query_selector_all(selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_frame.py", line 311, in query_selector_all
+    await self._channel.send("querySelectorAll", dict(selector=selector)),
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 61, in send
+    return await self._connection.wrap_api_call(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 528, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: Page.query_selector_all: Target page, context or browser has been closed
+
+[2025-07-06 01:44:36,776] ERROR: Outer loop error: Page.query_selector_all: Target page, context or browser has been closed
+[2025-07-06 01:44:36,777] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 775, in run_discord_responder
+    messages = await page.query_selector_all(MESSAGE_SELECTOR)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\async_api\_generated.py", line 8102, in query_selector_all
+    await self._impl_obj.query_selector_all(selector=selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_page.py", line 416, in query_selector_all
+    return await self._main_frame.query_selector_all(selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_frame.py", line 311, in query_selector_all
+    await self._channel.send("querySelectorAll", dict(selector=selector)),
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 61, in send
+    return await self._connection.wrap_api_call(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 528, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: Page.query_selector_all: Target page, context or browser has been closed
+
+[2025-07-06 02:02:59,905] ERROR: Outer loop error: Page.query_selector_all: Target page, context or browser has been closed
+[2025-07-06 02:02:59,906] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 775, in run_discord_responder
+    messages = await page.query_selector_all(MESSAGE_SELECTOR)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\async_api\_generated.py", line 8102, in query_selector_all
+    await self._impl_obj.query_selector_all(selector=selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_page.py", line 416, in query_selector_all
+    return await self._main_frame.query_selector_all(selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_frame.py", line 311, in query_selector_all
+    await self._channel.send("querySelectorAll", dict(selector=selector)),
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 61, in send
+    return await self._connection.wrap_api_call(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 528, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: Page.query_selector_all: Target page, context or browser has been closed
+
+[2025-07-06 02:03:02,979] ERROR: Outer loop error: Page.query_selector_all: Target page, context or browser has been closed
+[2025-07-06 02:03:02,980] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 775, in run_discord_responder
+    messages = await page.query_selector_all(MESSAGE_SELECTOR)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\async_api\_generated.py", line 8102, in query_selector_all
+    await self._impl_obj.query_selector_all(selector=selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_page.py", line 416, in query_selector_all
+    return await self._main_frame.query_selector_all(selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_frame.py", line 311, in query_selector_all
+    await self._channel.send("querySelectorAll", dict(selector=selector)),
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 61, in send
+    return await self._connection.wrap_api_call(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 528, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: Page.query_selector_all: Target page, context or browser has been closed
+
+[2025-07-06 02:06:00,982] ERROR: Outer loop error: Page.query_selector_all: Target page, context or browser has been closed
+[2025-07-06 02:06:00,983] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 775, in run_discord_responder
+    messages = await page.query_selector_all(MESSAGE_SELECTOR)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\async_api\_generated.py", line 8102, in query_selector_all
+    await self._impl_obj.query_selector_all(selector=selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_page.py", line 416, in query_selector_all
+    return await self._main_frame.query_selector_all(selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_frame.py", line 311, in query_selector_all
+    await self._channel.send("querySelectorAll", dict(selector=selector)),
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 61, in send
+    return await self._connection.wrap_api_call(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 528, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: Page.query_selector_all: Target page, context or browser has been closed
+
+[2025-07-06 02:13:22,975] ERROR: Outer loop error: Page.query_selector_all: Target page, context or browser has been closed
+[2025-07-06 02:13:22,976] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 775, in run_discord_responder
+    messages = await page.query_selector_all(MESSAGE_SELECTOR)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\async_api\_generated.py", line 8102, in query_selector_all
+    await self._impl_obj.query_selector_all(selector=selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_page.py", line 416, in query_selector_all
+    return await self._main_frame.query_selector_all(selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_frame.py", line 311, in query_selector_all
+    await self._channel.send("querySelectorAll", dict(selector=selector)),
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 61, in send
+    return await self._connection.wrap_api_call(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 528, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: Page.query_selector_all: Target page, context or browser has been closed
+
+[2025-07-06 04:06:32,884] ERROR: Outer loop error: Page.query_selector_all: Target page, context or browser has been closed
+[2025-07-06 04:06:32,885] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 775, in run_discord_responder
+    messages = await page.query_selector_all(MESSAGE_SELECTOR)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\async_api\_generated.py", line 8102, in query_selector_all
+    await self._impl_obj.query_selector_all(selector=selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_page.py", line 416, in query_selector_all
+    return await self._main_frame.query_selector_all(selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_frame.py", line 311, in query_selector_all
+    await self._channel.send("querySelectorAll", dict(selector=selector)),
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 61, in send
+    return await self._connection.wrap_api_call(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 528, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: Page.query_selector_all: Target page, context or browser has been closed
+
+[2025-07-06 04:06:35,962] ERROR: Outer loop error: Page.query_selector_all: Target page, context or browser has been closed
+[2025-07-06 04:06:35,963] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 775, in run_discord_responder
+    messages = await page.query_selector_all(MESSAGE_SELECTOR)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\async_api\_generated.py", line 8102, in query_selector_all
+    await self._impl_obj.query_selector_all(selector=selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_page.py", line 416, in query_selector_all
+    return await self._main_frame.query_selector_all(selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_frame.py", line 311, in query_selector_all
+    await self._channel.send("querySelectorAll", dict(selector=selector)),
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 61, in send
+    return await self._connection.wrap_api_call(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 528, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: Page.query_selector_all: Target page, context or browser has been closed
+
+[2025-07-06 04:18:31,524] ERROR: Outer loop error: ElementHandle.get_attribute: Target page, context or browser has been closed
+Call log:
+  - waiting for locator(":scope")
+
+[2025-07-06 04:18:31,527] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 790, in run_discord_responder
+    dt_str = await time_elem.get_attribute('datetime')
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\async_api\_generated.py", line 1825, in get_attribute
+    return mapping.from_maybe_impl(await self._impl_obj.get_attribute(name=name))
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_element_handle.py", line 72, in get_attribute
+    return await self._channel.send("getAttribute", dict(name=name))
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 61, in send
+    return await self._connection.wrap_api_call(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 528, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: ElementHandle.get_attribute: Target page, context or browser has been closed
+Call log:
+  - waiting for locator(":scope")
+
+
+[2025-07-06 04:45:32,495] INFO: Replied: FwCLSvSaRj1Fb5sYNzmh3cV4BsmhkUAqQ2nHvqcD ... -> Still not convinced on OG AMERICA PARTY  ...
+[2025-07-06 05:00:28,974] INFO: Replied:  dog with aura [98.7K/59.8%] - dora/SOL ... -> I'm still on the fence about OG AMERICA  ...
+[2025-07-06 06:42:38,578] ERROR: Outer loop error: Page.query_selector_all: Target page, context or browser has been closed
+[2025-07-06 06:42:38,579] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 791, in run_discord_responder
+    messages = await page.query_selector_all(MESSAGE_SELECTOR)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\async_api\_generated.py", line 8102, in query_selector_all
+    await self._impl_obj.query_selector_all(selector=selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_page.py", line 416, in query_selector_all
+    return await self._main_frame.query_selector_all(selector)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_frame.py", line 311, in query_selector_all
+    await self._channel.send("querySelectorAll", dict(selector=selector)),
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 61, in send
+    return await self._connection.wrap_api_call(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 528, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: Page.query_selector_all: Target page, context or browser has been closed
+
+[2025-07-06 07:58:39,073] ERROR: Outer loop error: Page.wait_for_selector: Timeout 15000ms exceeded.
+Call log:
+  - waiting for locator("div[role=\"textbox\"][contenteditable=\"true\"]") to be visible
+
+[2025-07-06 07:58:39,075] ERROR: Traceback (most recent call last):
+  File "c:\Users\Administrator\Desktop\spamer\discord_responder.py", line 948, in run_discord_responder
+    input_box = await page.wait_for_selector(INPUT_SELECTOR, timeout=15000)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\async_api\_generated.py", line 8176, in wait_for_selector
+    await self._impl_obj.wait_for_selector(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_page.py", line 425, in wait_for_selector
+    return await self._main_frame.wait_for_selector(**locals_to_params(locals()))
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_frame.py", line 323, in wait_for_selector
+    await self._channel.send("waitForSelector", locals_to_params(locals()))
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 61, in send
+    return await self._connection.wrap_api_call(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 528, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Page.wait_for_selector: Timeout 15000ms exceeded.
+Call log:
+  - waiting for locator("div[role=\"textbox\"][contenteditable=\"true\"]") to be visible
+
+
